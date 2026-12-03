@@ -218,3 +218,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Large image datasets
+dataset/**/*.png
+dataset/**/*.jpg
+dataset/**/*.jpeg
+dataset/**/*.tif
+dataset/**/*.tiff
+
+# Notebook-generated images
+notebooks/*.png
+notebooks/*.jpg
+notebooks/test_outputs/

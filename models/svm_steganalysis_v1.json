@@ -1,0 +1,41 @@
+{
+    "model_name": "SVM Steganalysis",
+    "version": "1.0",
+    "feature_count": 18,
+    "feature_names": [
+        "r_lsb_one_ratio",
+        "r_lsb_neighbor_agreement",
+        "r_histogram_imbalance",
+        "r_bitplane_agreement",
+        "r_horizontal_agreement",
+        "r_vertical_agreement",
+        "g_lsb_one_ratio",
+        "g_lsb_neighbor_agreement",
+        "g_histogram_imbalance",
+        "g_bitplane_agreement",
+        "g_horizontal_agreement",
+        "g_vertical_agreement",
+        "b_lsb_one_ratio",
+        "b_lsb_neighbor_agreement",
+        "b_histogram_imbalance",
+        "b_bitplane_agreement",
+        "b_horizontal_agreement",
+        "b_vertical_agreement"
+    ],
+    "feature_extractor": "extract_image_features_v2",
+    "image_size": [
+        256,
+        256
+    ],
+    "training_samples": 1470,
+    "training_data": "UCID training split",
+    "kernel": "rbf",
+    "C": 1.0,
+    "gamma": 0.1,
+    "class_weight": "balanced",
+    "threshold": 0.0,
+    "label_mapping": {
+        "0": "Cover",
+        "1": "Stego"
+    }
+}
